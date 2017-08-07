@@ -18,6 +18,8 @@ Use the _File_ menu to load a picture into the workspace. FacePalm supports the 
 
 The list on the left hand side shows points, segments and lines. To place a point, select it in the point list, then click the left mouse button on the correct location in the picture. If you "just missed it", don't move the mouse pointer yet. Instead, hit the space bar on the keyboard to select the same point again and wiggle the mouse pointer a bit and click the left mouse button again to improve the placement.
 
+![FacePalm workspace with points, lines and segments](https://github.com/swsch/FacePalm/blob/master/wiki/FacePalm%20workspace.png)
+
 To select the next point, you can either left-click in the list or move the selection with the up/down arrow keys on your keyboard.
 
 #### Save your Work
