@@ -6,6 +6,8 @@ FacePalm comes as a single executable, that should work on a modern Windows comp
 
 The easiest way to work with FacePalm is to create a dedicated directory containing the program and the definitions file used for the current project, as starting the program will load `Definitions.csv` from the current directory. It will also load the default image `splash.jpg` (currently a 100x100 grid), on which you can place a few points as target practice and to check that the exported data matches your expectations.
 
+![Contents of FacePalm working directory](https://github.com/swsch/FacePalm/blob/master/wiki/FacePalm%20working%20directory.png)
+
 ### Usual Workflow
 
 #### Load Picture
