@@ -9,9 +9,9 @@ measuring the individual images.
 A definitions file is a basic CSV file (currently using `;` as field separator). A line in this file is
 considered to be usable data if it starts with one of the following key words:
 
-  * `point`
-  * `segment`
-  * `line`
+  * `point`: a distinct landmark on the image, coordinates will be exported
+  * `segment`: a finite line segment between two points, length will be exported
+  * `line`: a straight line through two points, auxiliary object, no data will be exported
 
 All other lines are not used by FacePalm and can be freely used to provide comments or history of modifications.
 
