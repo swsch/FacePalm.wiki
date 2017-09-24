@@ -29,7 +29,7 @@ The list on the left hand side shows points, segments and lines. To place a poin
 
 ![FacePalm workspace with points, lines and segments](https://github.com/swsch/FacePalm/blob/master/wiki/FacePalm%20workspace.png)
 
-Once a point has been located, its name is highlighted. If both points of a segment or line have been defined, the name of the segment or line is automatically highlighted and the segment or line becomes visible (unless you have hidden them via the `View` menu).
+Once a point has been located, its name is highlighted. If both points of a segment or line have been defined, the name of the segment or line is automatically highlighted and the segment or line becomes visible. Once they are defined you can hide and show individual segments and lines by clicking on their entry in the list.
 
 To select the next point, you can either left-click in the list or move the selection with the up/down arrow keys on your keyboard.
 
@@ -46,4 +46,4 @@ Not only does this allow you to continue working on the same picture at a later 
 
 Once all points are placed, you can export their coordinates and the lengths of the defined line segments to a csv-file for further processing with suitable statistical methods. If you choose to save in a "new" file, a leading line with column headings will be created before the data is written. If you choose a file that already exists, only a single line with the data of the current picture is appended to the file.
 
-You can also export the image including currently visible objects for presentations or publications. Note that the saved image is just the painting, carrying considerably less accessible information than the zip archive mentioned above.
+You can also export the image including currently visible objects for presentations or publications. Note that the saved image is just the painting, carrying considerably less accessible information than the zip archive mentioned above. You can hide and show individual segments and lines by clicking on their entries in the definition lists.
